@@ -267,6 +267,7 @@ There is an additional root-level `tsconfig.json` that is used for IDE integrati
   "compileOnSave": false,
   "compilerOptions": {
     "outDir": "./dist/out-tsc",
+    "target": "es5",
     "sourceMap": true,
     "declaration": false,
     "moduleResolution": "node",
